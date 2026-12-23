@@ -33,7 +33,7 @@
     "@upstash/redis": "^1.41.0",
     "ably": "^2.30.0",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.16",
+    "hono": "^4.13.28",
     "posthog-node": "^5.61.2",
     "resend": "^6.37.0",
     "stripe": "^23.1.0",
